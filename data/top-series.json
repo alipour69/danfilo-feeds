@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T12:39:43Z",
+ "updated_at": "2026-12-27T11:09:37Z",
  "data": [
   {
    "id": "tt0903747",
@@ -667,17 +667,17 @@
    "imdb_rate": "8.7"
   },
   {
-   "id": "tt10986410",
+   "id": "tt0988824",
    "rank": 96,
-   "title": "Ted Lasso",
-   "image": "https://m.media-amazon.com/images/M/MV5BM2ZlYTU0YWUtMzY4OC00N2JkLTk1ZGQtN2UxNWJhMTBkMzM4XkEyXkFqcGc@._V1_.jpg",
+   "title": "Naruto: Shippuden",
+   "image": "https://m.media-amazon.com/images/M/MV5BNTk3MDA1ZjAtNTRhYS00YzNiLTgwOGEtYWRmYTQ3NjA0NTAwXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.7"
   },
   {
-   "id": "tt0988824",
+   "id": "tt10986410",
    "rank": 97,
-   "title": "Naruto: Shippuden",
-   "image": "https://m.media-amazon.com/images/M/MV5BNTk3MDA1ZjAtNTRhYS00YzNiLTgwOGEtYWRmYTQ3NjA0NTAwXkEyXkFqcGc@._V1_.jpg",
+   "title": "Ted Lasso",
+   "image": "https://m.media-amazon.com/images/M/MV5BM2ZlYTU0YWUtMzY4OC00N2JkLTk1ZGQtN2UxNWJhMTBkMzM4XkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.7"
   },
   {
@@ -744,32 +744,32 @@
    "imdb_rate": "8.7"
   },
   {
-   "id": "tt38268282",
-   "rank": 107,
-   "title": "Steel Ball Run: JoJo's Bizarre Adventure",
-   "image": "https://m.media-amazon.com/images/M/MV5BZDFmY2JjYmYtNjZhOC00ODJkLTliMjYtM2Y4YzBjMWE0ZGZjXkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "9.2"
-  },
-  {
    "id": "tt0804503",
-   "rank": 108,
+   "rank": 107,
    "title": "Mad Men",
    "image": "https://m.media-amazon.com/images/M/MV5BYTNjNjc5OWQtYjMxNC00MzEwLWIxM2UtNjU3NzhkNjZmNGI3XkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.7"
   },
   {
    "id": "tt0387764",
-   "rank": 109,
+   "rank": 108,
    "title": "Peep Show",
    "image": "https://m.media-amazon.com/images/M/MV5BNmQ0MGMwNjMtNmEyMC00OTA2LTg4YTEtNjBhNjNkYTgzMmZlXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.7"
   },
   {
    "id": "tt0281491",
-   "rank": 110,
+   "rank": 109,
    "title": "Still Game",
    "image": "https://m.media-amazon.com/images/M/MV5BNzlkNmM1YTAtZTVhNS00ODhlLTg2MGUtYTU3NDMxYWZiZjI2XkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.9"
+  },
+  {
+   "id": "tt38268282",
+   "rank": 110,
+   "title": "Steel Ball Run: JoJo's Bizarre Adventure",
+   "image": "https://m.media-amazon.com/images/M/MV5BZDFmY2JjYmYtNjZhOC00ODJkLTliMjYtM2Y4YzBjMWE0ZGZjXkEyXkFqcGc@._V1_.jpg",
+   "imdb_rate": "9.2"
   },
   {
    "id": "tt16026746",
@@ -814,18 +814,18 @@
    "imdb_rate": "8.7"
   },
   {
-   "id": "tt0994314",
-   "rank": 117,
-   "title": "Code Geass: Lelouch of the Rebellion",
-   "image": "https://m.media-amazon.com/images/M/MV5BNTk4MWYwNmUtODFjNC00NWJhLWExNGYtMGU4YmRlNzEwOTY1XkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "8.7"
-  },
-  {
    "id": "tt0481256",
-   "rank": 118,
+   "rank": 117,
    "title": "Fighting Spirit",
    "image": "https://m.media-amazon.com/images/M/MV5BN2UzMmM5NTQtYjUxYy00OWVjLTkwOWMtYzFhOGQxN2VlZjI5XkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.8"
+  },
+  {
+   "id": "tt0994314",
+   "rank": 118,
+   "title": "Code Geass: Lelouch of the Rebellion",
+   "image": "https://m.media-amazon.com/images/M/MV5BNTk4MWYwNmUtODFjNC00NWJhLWExNGYtMGU4YmRlNzEwOTY1XkEyXkFqcGc@._V1_.jpg",
+   "imdb_rate": "8.7"
   },
   {
    "id": "tt0268093",
@@ -884,17 +884,17 @@
    "imdb_rate": "8.7"
   },
   {
-   "id": "tt7472896",
+   "id": "tt5555260",
    "rank": 127,
-   "title": "Mr Inbetween",
-   "image": "https://m.media-amazon.com/images/M/MV5BMmI3MmFiODctNzhkZi00ZWVmLWJjYTctYzMyMmIxNGE1ZGZhXkEyXkFqcGc@._V1_.jpg",
+   "title": "This Is Us",
+   "image": "https://m.media-amazon.com/images/M/MV5BNzk4YzY2ZjUtNTQ2YS00MWQ5LTgzZjctZTRlMmZlMzNjNDc3XkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.7"
   },
   {
-   "id": "tt5555260",
+   "id": "tt7472896",
    "rank": 128,
-   "title": "This Is Us",
-   "image": "https://m.media-amazon.com/images/M/MV5BNzk4YzY2ZjUtNTQ2YS00MWQ5LTgzZjctZTRlMmZlMzNjNDc3XkEyXkFqcGc@._V1_.jpg",
+   "title": "Mr Inbetween",
+   "image": "https://m.media-amazon.com/images/M/MV5BMmI3MmFiODctNzhkZi00ZWVmLWJjYTctYzMyMmIxNGE1ZGZhXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.7"
   },
   {
@@ -975,18 +975,18 @@
    "imdb_rate": "8.6"
   },
   {
-   "id": "tt30263074",
-   "rank": 140,
-   "title": "Sapne Vs Everyone",
-   "image": "https://m.media-amazon.com/images/M/MV5BOTAyNzJkMDYtNGI4ZS00OGI4LTlkNTItZTQ5ZDVmYzAwN2JlXkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "9.2"
-  },
-  {
    "id": "tt13991232",
-   "rank": 141,
+   "rank": 140,
    "title": "1883",
    "image": "https://m.media-amazon.com/images/M/MV5BMDBjZDQyMWMtZmI0My00MzJlLWFhMTMtNWZmOTJkNzFlZTliXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.6"
+  },
+  {
+   "id": "tt30263074",
+   "rank": 141,
+   "title": "Sapne Vs Everyone",
+   "image": "https://m.media-amazon.com/images/M/MV5BOTAyNzJkMDYtNGI4ZS00OGI4LTlkNTItZTQ5ZDVmYzAwN2JlXkEyXkFqcGc@._V1_.jpg",
+   "imdb_rate": "9.2"
   },
   {
    "id": "tt1518542",
@@ -1259,7 +1259,7 @@
    "rank": 180,
    "title": "Dopesick",
    "image": "https://m.media-amazon.com/images/M/MV5BYmM0ZGFkZTctZjg2Ny00YmFhLThhNmItZjRjODk4ZGJhNWY3XkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "8.6"
+   "imdb_rate": "8.5"
   },
   {
    "id": "tt1486217",
@@ -1304,32 +1304,32 @@
    "imdb_rate": "8.6"
   },
   {
-   "id": "tt4574334",
-   "rank": 187,
-   "title": "Stranger Things",
-   "image": "https://m.media-amazon.com/images/M/MV5BMjEzMDAxOTUyMV5BMl5BanBnXkFtZTgwNzAxMzYzOTE@._V1_.jpg",
-   "imdb_rate": "8.6"
-  },
-  {
    "id": "tt0380136",
-   "rank": 188,
+   "rank": 187,
    "title": "QI",
    "image": "https://m.media-amazon.com/images/M/MV5BOWQ4ZDNkOTEtYzZjMS00NDQ1LTljYWEtZTk3NGMxZDQ3ZTE3XkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.6"
   },
   {
-   "id": "tt0314979",
-   "rank": 189,
-   "title": "Battlestar Galactica",
-   "image": "https://m.media-amazon.com/images/M/MV5BNjYwYTVjMWMtZDEwYS00ODUzLWIwN2UtYTRjODUxYzU4MWEzXkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "8.5"
+   "id": "tt4574334",
+   "rank": 188,
+   "title": "Stranger Things",
+   "image": "https://m.media-amazon.com/images/M/MV5BMjEzMDAxOTUyMV5BMl5BanBnXkFtZTgwNzAxMzYzOTE@._V1_.jpg",
+   "imdb_rate": "8.6"
   },
   {
    "id": "tt2701582",
-   "rank": 190,
+   "rank": 189,
    "title": "Endeavour",
    "image": "https://m.media-amazon.com/images/M/MV5BOTdhYzQyMzItNTk0YS00MWNmLWFlMDctZGU0NGEzYTVlZTgzXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.6"
+  },
+  {
+   "id": "tt0314979",
+   "rank": 190,
+   "title": "Battlestar Galactica",
+   "image": "https://m.media-amazon.com/images/M/MV5BNjYwYTVjMWMtZDEwYS00ODUzLWIwN2UtYTRjODUxYzU4MWEzXkEyXkFqcGc@._V1_.jpg",
+   "imdb_rate": "8.5"
   },
   {
    "id": "tt1710308",
@@ -1528,18 +1528,18 @@
    "imdb_rate": "8.5"
   },
   {
-   "id": "tt20859920",
-   "rank": 219,
-   "title": "Alchemy of Souls",
-   "image": "https://m.media-amazon.com/images/M/MV5BNDFjN2YyNmEtNWNmNi00OTBiLWE4ZjYtYzU0MzMwOTM5NDZlXkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "8.7"
-  },
-  {
    "id": "tt10590066",
-   "rank": 220,
+   "rank": 219,
    "title": "All Creatures Great & Small",
    "image": "https://m.media-amazon.com/images/M/MV5BMThlZmFhOTUtNzM3My00YTAwLWEzMDMtYmI0MGZiOTlkOTQ4XkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.6"
+  },
+  {
+   "id": "tt20859920",
+   "rank": 220,
+   "title": "Alchemy of Souls",
+   "image": "https://m.media-amazon.com/images/M/MV5BNDFjN2YyNmEtNWNmNi00OTBiLWE4ZjYtYzU0MzMwOTM5NDZlXkEyXkFqcGc@._V1_.jpg",
+   "imdb_rate": "8.7"
   },
   {
    "id": "tt0403778",
@@ -1570,17 +1570,17 @@
    "imdb_rate": "8.5"
   },
   {
-   "id": "tt0988818",
+   "id": "tt36988358",
    "rank": 225,
-   "title": "Gintama",
-   "image": "https://m.media-amazon.com/images/M/MV5BNTMzNjE0N2ItNjFiYi00NmIzLTk1MzMtZWFjNThjMzI5MTJlXkEyXkFqcGc@._V1_.jpg",
+   "title": "Takopi's Original Sin",
+   "image": "https://m.media-amazon.com/images/M/MV5BYmRkN2I1OGEtOWM3Yi00NjViLWJjMDktYTNmZTMxYjBiNTU3XkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.7"
   },
   {
-   "id": "tt36988358",
+   "id": "tt0988818",
    "rank": 226,
-   "title": "Takopi's Original Sin",
-   "image": "https://m.media-amazon.com/images/M/MV5BYmRkN2I1OGEtOWM3Yi00NjViLWJjMDktYTNmZTMxYjBiNTU3XkEyXkFqcGc@._V1_.jpg",
+   "title": "Gintama",
+   "image": "https://m.media-amazon.com/images/M/MV5BNTMzNjE0N2ItNjFiYi00NmIzLTk1MzMtZWFjNThjMzI5MTJlXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.7"
   },
   {
@@ -1647,17 +1647,17 @@
    "imdb_rate": "8.6"
   },
   {
-   "id": "tt0290988",
+   "id": "tt3526078",
    "rank": 236,
-   "title": "Trailer Park Boys",
-   "image": "https://m.media-amazon.com/images/M/MV5BOTA0NTAwMTc1MF5BMl5BanBnXkFtZTgwODk2NjY0ODE@._V1_.jpg",
+   "title": "Schitt's Creek",
+   "image": "https://m.media-amazon.com/images/M/MV5BODk2Nzg4OWYtODczMy00NWRkLTg5ODQtZTU1ZGRhMzRhZGZhXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.5"
   },
   {
-   "id": "tt3526078",
+   "id": "tt0290988",
    "rank": 237,
-   "title": "Schitt's Creek",
-   "image": "https://m.media-amazon.com/images/M/MV5BODk2Nzg4OWYtODczMy00NWRkLTg5ODQtZTU1ZGRhMzRhZGZhXkEyXkFqcGc@._V1_.jpg",
+   "title": "Trailer Park Boys",
+   "image": "https://m.media-amazon.com/images/M/MV5BOTA0NTAwMTc1MF5BMl5BanBnXkFtZTgwODk2NjY0ODE@._V1_.jpg",
    "imdb_rate": "8.5"
   },
   {
@@ -1738,15 +1738,8 @@
    "imdb_rate": "8.6"
   },
   {
-   "id": "tt3212600",
-   "rank": 249,
-   "title": "Mahabharat",
-   "image": "https://m.media-amazon.com/images/M/MV5BYzM1MmNhMGQtNDliNy00ZDIwLTg1MDQtN2NjZjUyNTg2MGMxXkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "8.7"
-  },
-  {
    "id": "tt2575988",
-   "rank": 250,
+   "rank": 249,
    "title": "Silicon Valley",
    "image": "https://m.media-amazon.com/images/M/MV5BMjhhYmZjZjgtOTc3Mi00ZmY3LWI3MTUtYzcyOGMxYWFmN2YyXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.5"

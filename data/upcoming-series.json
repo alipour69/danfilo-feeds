@@ -1,14 +1,6 @@
 {
- "updated_at": "2026-12-26T12:39:43Z",
+ "updated_at": "2026-12-27T11:09:37Z",
  "data": [
-  {
-   "id": "tt50930548",
-   "title": "Animal Oddballs",
-   "full_title": "Animal Oddballs (2026)",
-   "date": "2026-12-26",
-   "type": "series",
-   "image": "https://m.media-amazon.com/images/M/MV5BYzg1NjJiZTQtNzgyZS00Yjc4LWJlNTctOTExYzYxNDQwZmNkXkEyXkFqcGc@._V1_.jpg"
-  },
   {
    "id": "tt5184576",
    "title": "The Adrenaline Man",
@@ -51,8 +43,8 @@
   },
   {
    "id": "tt41390969",
-   "title": "Enfim Sós",
-   "full_title": "Enfim Sós (2027)",
+   "title": "Just the Two of Us",
+   "full_title": "Just the Two of Us (2027)",
    "date": "2027-01-06",
    "type": "series",
    "image": "https://m.media-amazon.com/images/M/MV5BMTVmYTE3ODQtYWUyNi00OTkzLWEzZDQtNzA5ZmFhYzlmYTU0XkEyXkFqcGc@._V1_.jpg"
