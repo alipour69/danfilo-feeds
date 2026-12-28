@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T11:09:37Z",
+ "updated_at": "2026-12-28T13:04:04Z",
  "data": [
   {
    "id": "tt9810236",
@@ -8,6 +8,14 @@
    "date": "2026-12-30",
    "type": "movie",
    "image": "https://m.media-amazon.com/images/M/MV5BZDkwNDJjNDUtNTRhNy00ZWRiLTkxNTMtZmI2N2I3ODg1OWYzXkEyXkFqcGc@._V1_.jpg"
+  },
+  {
+   "id": "tt34378250",
+   "title": "Pendulum",
+   "full_title": "Pendulum (2027)",
+   "date": "2027-01-01",
+   "type": "movie",
+   "image": "https://m.media-amazon.com/images/M/MV5BMGQ1OWE4MDgtODc1MS00MjRmLWI2NGItOWFjN2FmMzVkMGYyXkEyXkFqcGc@._V1_.jpg"
   },
   {
    "id": "tt32768282",

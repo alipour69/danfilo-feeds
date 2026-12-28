@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T11:09:37Z",
+ "updated_at": "2026-12-28T13:04:04Z",
  "data": [
   {
    "id": "tt5184576",
@@ -31,12 +31,20 @@
    "full_title": "Baywatch (2027)",
    "date": "2027-01-03",
    "type": "series",
-   "image": "https://m.media-amazon.com/images/M/MV5BNjM0Mjc3ZjUtMTgzMy00ZjRiLWIwMTMtOGRmNDRhMjc0OGRhXkEyXkFqcGc@._V1_.jpg"
+   "image": "https://m.media-amazon.com/images/M/MV5BN2JmMzU2YjEtOGI0Mi00ZTlkLWJhZWMtNmZhODIxZjNkODA1XkEyXkFqcGc@._V1_.jpg"
   },
   {
    "id": "tt53492112",
    "title": "Ringleader: Vince McMahon and the Dark World of Wrestling",
    "full_title": "Ringleader: Vince McMahon and the Dark World of Wrestling (2027)",
+   "date": "2027-01-05",
+   "type": "series",
+   "image": ""
+  },
+  {
+   "id": "tt53894545",
+   "title": "Surviving a Scandal",
+   "full_title": "Surviving a Scandal (2027)",
    "date": "2027-01-05",
    "type": "series",
    "image": ""
@@ -64,6 +72,22 @@
    "date": "2027-01-06",
    "type": "series",
    "image": "https://m.media-amazon.com/images/M/MV5BMzg2YWQzYjctODI2YS00ZjAwLTkwMGItMWNiNTIwNjU5MDlhXkEyXkFqcGc@._V1_.jpg"
+  },
+  {
+   "id": "tt53194409",
+   "title": "Vanity Fair: Notorious",
+   "full_title": "Vanity Fair: Notorious (2027)",
+   "date": "2027-01-06",
+   "type": "series",
+   "image": "https://m.media-amazon.com/images/M/MV5BMzM5OTBmOGUtODFlNS00MTc2LWJmYzktMTU2NWI5OWRiNDhkXkEyXkFqcGc@._V1_.jpg"
+  },
+  {
+   "id": "tt40208189",
+   "title": "New State of Mind",
+   "full_title": "New State of Mind (2027)",
+   "date": "2027-01-07",
+   "type": "series",
+   "image": "https://m.media-amazon.com/images/M/MV5BYWYxZWE1OWYtNDdjZi00Y2ZjLTg5Y2EtYmM5Mzk5MDhhYzA4XkEyXkFqcGc@._V1_.jpg"
   },
   {
    "id": "tt34688190",
@@ -94,6 +118,14 @@
    "title": "The Voice: Celebrity",
    "full_title": "The Voice: Celebrity (2027)",
    "date": "2027-02-01",
+   "type": "series",
+   "image": ""
+  },
+  {
+   "id": "tt37276618",
+   "title": "The Bible Revealed",
+   "full_title": "The Bible Revealed (2027)",
+   "date": "2027-02-02",
    "type": "series",
    "image": ""
   },

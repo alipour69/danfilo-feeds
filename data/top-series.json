@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T11:09:37Z",
+ "updated_at": "2026-12-28T13:04:04Z",
  "data": [
   {
    "id": "tt0903747",
@@ -541,18 +541,18 @@
    "imdb_rate": "8.8"
   },
   {
-   "id": "tt5182866",
-   "rank": 78,
-   "title": "Reply 1988",
-   "image": "https://m.media-amazon.com/images/M/MV5BZDBiNDE1NzUtYmU0OS00YmUxLTljODUtOTczNDE3ZGQ0MmYzXkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "9.0"
-  },
-  {
    "id": "tt0193676",
-   "rank": 79,
+   "rank": 78,
    "title": "Freaks and Geeks",
    "image": "https://m.media-amazon.com/images/M/MV5BNDk4MTRlZjMtYTMxYi00ZjdkLWEyYjYtZjg1NjBlMzY2MDIzXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.7"
+  },
+  {
+   "id": "tt5182866",
+   "rank": 79,
+   "title": "Reply 1988",
+   "image": "https://m.media-amazon.com/images/M/MV5BZDBiNDE1NzUtYmU0OS00YmUxLTljODUtOTczNDE3ZGQ0MmYzXkEyXkFqcGc@._V1_.jpg",
+   "imdb_rate": "9.0"
   },
   {
    "id": "tt1831164",
@@ -765,18 +765,18 @@
    "imdb_rate": "8.9"
   },
   {
-   "id": "tt38268282",
-   "rank": 110,
-   "title": "Steel Ball Run: JoJo's Bizarre Adventure",
-   "image": "https://m.media-amazon.com/images/M/MV5BZDFmY2JjYmYtNjZhOC00ODJkLTliMjYtM2Y4YzBjMWE0ZGZjXkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "9.2"
-  },
-  {
    "id": "tt16026746",
-   "rank": 111,
+   "rank": 110,
    "title": "X-Men '97",
    "image": "https://m.media-amazon.com/images/M/MV5BZDE0Zjk5OGYtZTk3OC00ZDZhLWE2NGQtNzc3NmJhNjljYzY5XkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.7"
+  },
+  {
+   "id": "tt38268282",
+   "rank": 111,
+   "title": "Steel Ball Run: JoJo's Bizarre Adventure",
+   "image": "https://m.media-amazon.com/images/M/MV5BZDFmY2JjYmYtNjZhOC00ODJkLTliMjYtM2Y4YzBjMWE0ZGZjXkEyXkFqcGc@._V1_.jpg",
+   "imdb_rate": "9.2"
   },
   {
    "id": "tt13309742",
@@ -912,18 +912,18 @@
    "imdb_rate": "8.6"
   },
   {
-   "id": "tt14392248",
-   "rank": 131,
-   "title": "Aspirants",
-   "image": "https://m.media-amazon.com/images/M/MV5BNjQ4NjFlMDMtMjczZC00YmU5LWI0YjgtMzU0YTkwNGIwNjNkXkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "9.1"
-  },
-  {
    "id": "tt10801534",
-   "rank": 132,
+   "rank": 131,
    "title": "How to with John Wilson",
    "image": "https://m.media-amazon.com/images/M/MV5BYTQwMTMyODYtNzkwOC00MmM0LTkyNGItNDAxYjE0Yjc1NjhhXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.7"
+  },
+  {
+   "id": "tt14392248",
+   "rank": 132,
+   "title": "Aspirants",
+   "image": "https://m.media-amazon.com/images/M/MV5BNjQ4NjFlMDMtMjczZC00YmU5LWI0YjgtMzU0YTkwNGIwNjNkXkEyXkFqcGc@._V1_.jpg",
+   "imdb_rate": "9.1"
   },
   {
    "id": "tt0111958",
@@ -989,32 +989,32 @@
    "imdb_rate": "9.2"
   },
   {
-   "id": "tt1518542",
-   "rank": 142,
-   "title": "Sarabhai V/S Sarabhai",
-   "image": "https://m.media-amazon.com/images/M/MV5BYzQ5OWMxM2YtZDVkNS00Y2E4LWJmOTItYmMwNTM0Nzk4NTczXkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "8.8"
-  },
-  {
    "id": "tt3322312",
-   "rank": 143,
+   "rank": 142,
    "title": "Daredevil",
    "image": "https://m.media-amazon.com/images/M/MV5BODcwOTg2MDE3NF5BMl5BanBnXkFtZTgwNTUyNTY1NjM@._V1_.jpg",
    "imdb_rate": "8.6"
   },
   {
    "id": "tt4786824",
-   "rank": 144,
+   "rank": 143,
    "title": "The Crown",
    "image": "https://m.media-amazon.com/images/M/MV5BODcyODZlZDMtZGE0Ni00NjBhLWJlYTAtZDdlNWY3MzkwMGVhXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.6"
   },
   {
    "id": "tt0348914",
-   "rank": 145,
+   "rank": 144,
    "title": "Deadwood",
    "image": "https://m.media-amazon.com/images/M/MV5BODFiMjBkNDMtN2I1NS00YWM3LTliNWEtMTg0NjVlN2I5YTNlXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.6"
+  },
+  {
+   "id": "tt1518542",
+   "rank": 145,
+   "title": "Sarabhai V/S Sarabhai",
+   "image": "https://m.media-amazon.com/images/M/MV5BYzQ5OWMxM2YtZDVkNS00Y2E4LWJmOTItYmMwNTM0Nzk4NTczXkEyXkFqcGc@._V1_.jpg",
+   "imdb_rate": "8.8"
   },
   {
    "id": "tt0096657",
@@ -1080,18 +1080,18 @@
    "imdb_rate": "8.6"
   },
   {
-   "id": "tt10332508",
-   "rank": 155,
-   "title": "Primal",
-   "image": "https://m.media-amazon.com/images/M/MV5BOTc0NTUyYmItOTY4Yi00ZjY5LWI1NjMtNDgyODJhYWRiY2UxXkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "8.6"
-  },
-  {
    "id": "tt4063800",
-   "rank": 156,
+   "rank": 155,
    "title": "The Bureau",
    "image": "https://m.media-amazon.com/images/M/MV5BZDk2NDA3MzktNTQyOS00YjY0LWI2ZDgtMWI2MTQ5N2Q1Njg0XkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.7"
+  },
+  {
+   "id": "tt10332508",
+   "rank": 156,
+   "title": "Primal",
+   "image": "https://m.media-amazon.com/images/M/MV5BOTc0NTUyYmItOTY4Yi00ZjY5LWI1NjMtNDgyODJhYWRiY2UxXkEyXkFqcGc@._V1_.jpg",
+   "imdb_rate": "8.6"
   },
   {
    "id": "tt0229889",
@@ -1143,17 +1143,17 @@
    "imdb_rate": "8.6"
   },
   {
-   "id": "tt27497448",
+   "id": "tt9103932",
    "rank": 164,
-   "title": "A Knight of the Seven Kingdoms",
-   "image": "https://m.media-amazon.com/images/M/MV5BODQyMTVmYjYtN2Y0NC00OTVlLTgzODQtZDcyZWRhY2Q0ZDk4XkEyXkFqcGc@._V1_.jpg",
+   "title": "Greatest Events of WWII in Colour",
+   "image": "https://m.media-amazon.com/images/M/MV5BY2NmYjgzZTItNzllZC00YWFiLWEzOTAtNWMyNzhhMDdjOWQ2XkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.6"
   },
   {
-   "id": "tt9103932",
+   "id": "tt27497448",
    "rank": 165,
-   "title": "Greatest Events of WWII in Colour",
-   "image": "https://m.media-amazon.com/images/M/MV5BY2NmYjgzZTItNzllZC00YWFiLWEzOTAtNWMyNzhhMDdjOWQ2XkEyXkFqcGc@._V1_.jpg",
+   "title": "A Knight of the Seven Kingdoms",
+   "image": "https://m.media-amazon.com/images/M/MV5BODQyMTVmYjYtN2Y0NC00OTVlLTgzODQtZDcyZWRhY2Q0ZDk4XkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.6"
   },
   {
@@ -1318,10 +1318,10 @@
    "imdb_rate": "8.6"
   },
   {
-   "id": "tt2701582",
+   "id": "tt1710308",
    "rank": 189,
-   "title": "Endeavour",
-   "image": "https://m.media-amazon.com/images/M/MV5BOTdhYzQyMzItNTk0YS00MWNmLWFlMDctZGU0NGEzYTVlZTgzXkEyXkFqcGc@._V1_.jpg",
+   "title": "Regular Show",
+   "image": "https://m.media-amazon.com/images/M/MV5BMWVmMDJmYWQtMTg5Yy00NmJlLWJmNjEtYTIyYmRjMDdmMTRlXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.6"
   },
   {
@@ -1332,10 +1332,10 @@
    "imdb_rate": "8.5"
   },
   {
-   "id": "tt1710308",
+   "id": "tt2701582",
    "rank": 191,
-   "title": "Regular Show",
-   "image": "https://m.media-amazon.com/images/M/MV5BMWVmMDJmYWQtMTg5Yy00NmJlLWJmNjEtYTIyYmRjMDdmMTRlXkEyXkFqcGc@._V1_.jpg",
+   "title": "Endeavour",
+   "image": "https://m.media-amazon.com/images/M/MV5BOTdhYzQyMzItNTk0YS00MWNmLWFlMDctZGU0NGEzYTVlZTgzXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.6"
   },
   {
@@ -1423,25 +1423,25 @@
    "imdb_rate": "8.5"
   },
   {
-   "id": "tt13868972",
-   "rank": 204,
-   "title": "Rocket Boys",
-   "image": "https://m.media-amazon.com/images/M/MV5BNGI4Mzc5YjItMTkwMC00YTY4LTg0ZjgtMTk5N2EyM2RlYTM2XkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "8.8"
-  },
-  {
    "id": "tt6108262",
-   "rank": 205,
+   "rank": 204,
    "title": "Black Sun",
    "image": "https://m.media-amazon.com/images/M/MV5BYzMwMTY3NzktNGE0NC00MjJiLWIyNzMtNGY2MDU5ZTgyMDAyXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.8"
   },
   {
    "id": "tt0863046",
-   "rank": 206,
+   "rank": 205,
    "title": "Flight of the Conchords",
    "image": "https://m.media-amazon.com/images/M/MV5BYjQzYTdhNjYtN2IzOC00YzBiLTg5NDQtYzU4OTdmYzUxMjIxXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.5"
+  },
+  {
+   "id": "tt13868972",
+   "rank": 206,
+   "title": "Rocket Boys",
+   "image": "https://m.media-amazon.com/images/M/MV5BNGI4Mzc5YjItMTkwMC00YTY4LTg0ZjgtMTk5N2EyM2RlYTM2XkEyXkFqcGc@._V1_.jpg",
+   "imdb_rate": "8.8"
   },
   {
    "id": "tt35495073",
@@ -1486,17 +1486,17 @@
    "imdb_rate": "8.6"
   },
   {
-   "id": "tt5897304",
+   "id": "tt10048342",
    "rank": 213,
-   "title": "Mob Psycho 100",
-   "image": "https://m.media-amazon.com/images/M/MV5BYzU3NDM4ZjgtY2UyMi00YTczLTgyNDEtMjBiMDJlOGUxNjcxXkEyXkFqcGc@._V1_.jpg",
+   "title": "The Queen's Gambit",
+   "image": "https://m.media-amazon.com/images/M/MV5BMmRlNjQxNWQtMjk1OS00N2QxLTk0YWQtMzRhYjY5YTFhNjMxXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.5"
   },
   {
-   "id": "tt10048342",
+   "id": "tt5897304",
    "rank": 214,
-   "title": "The Queen's Gambit",
-   "image": "https://m.media-amazon.com/images/M/MV5BMmRlNjQxNWQtMjk1OS00N2QxLTk0YWQtMzRhYjY5YTFhNjMxXkEyXkFqcGc@._V1_.jpg",
+   "title": "Mob Psycho 100",
+   "image": "https://m.media-amazon.com/images/M/MV5BYzU3NDM4ZjgtY2UyMi00YTczLTgyNDEtMjBiMDJlOGUxNjcxXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.5"
   },
   {
@@ -1591,18 +1591,18 @@
    "imdb_rate": "8.5"
   },
   {
-   "id": "tt0163507",
-   "rank": 228,
-   "title": "Whose Line Is It Anyway?",
-   "image": "https://m.media-amazon.com/images/M/MV5BNjk5YmQ3YjYtYWM2My00MDQ3LTgxYTMtYzQ1ZjFlNDU4NDFjXkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "8.5"
-  },
-  {
    "id": "tt27446493",
-   "rank": 229,
+   "rank": 228,
    "title": "Twinkling Watermelon",
    "image": "https://m.media-amazon.com/images/M/MV5BZGNhMDc0NTgtODc1MS00ZWU5LTgwMWUtYmYzMDZjNDg5ODk1XkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.8"
+  },
+  {
+   "id": "tt0163507",
+   "rank": 229,
+   "title": "Whose Line Is It Anyway?",
+   "image": "https://m.media-amazon.com/images/M/MV5BNjk5YmQ3YjYtYWM2My00MDQ3LTgxYTMtYzQ1ZjFlNDU4NDFjXkEyXkFqcGc@._V1_.jpg",
+   "imdb_rate": "8.5"
   },
   {
    "id": "tt0112159",
@@ -1626,17 +1626,17 @@
    "imdb_rate": "8.6"
   },
   {
-   "id": "tt7278862",
+   "id": "tt1513168",
    "rank": 233,
-   "title": "My Brilliant Friend",
-   "image": "https://m.media-amazon.com/images/M/MV5BZjQ3NjZmMDMtNWE1MS00MWNlLWE4YzEtZjRkODhiZjJkMzIxXkEyXkFqcGc@._V1_.jpg",
+   "title": "Through the Wormhole",
+   "image": "https://m.media-amazon.com/images/M/MV5BMGQyNDAzNGItZWM5MC00ZDAxLTg1YjItYzhkZmU5NGQzMWEzXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.6"
   },
   {
-   "id": "tt1513168",
+   "id": "tt7278862",
    "rank": 234,
-   "title": "Through the Wormhole",
-   "image": "https://m.media-amazon.com/images/M/MV5BMGQyNDAzNGItZWM5MC00ZDAxLTg1YjItYzhkZmU5NGQzMWEzXkEyXkFqcGc@._V1_.jpg",
+   "title": "My Brilliant Friend",
+   "image": "https://m.media-amazon.com/images/M/MV5BZjQ3NjZmMDMtNWE1MS00MWNlLWE4YzEtZjRkODhiZjJkMzIxXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.6"
   },
   {
@@ -1668,18 +1668,18 @@
    "imdb_rate": "8.5"
   },
   {
-   "id": "tt1492966",
-   "rank": 239,
-   "title": "Louie",
-   "image": "https://m.media-amazon.com/images/M/MV5BMWI4NDMxNGMtZGUxOS00MjJkLWIxMmItZGE1ODNjMDFjYzZmXkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "8.5"
-  },
-  {
    "id": "tt1877368",
-   "rank": 240,
+   "rank": 239,
    "title": "The Great British Baking Show",
    "image": "https://m.media-amazon.com/images/M/MV5BNTc3MzZkZTQtMWM3MC00MThmLTlmNjctOWEwY2NjMzM2NTllXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.6"
+  },
+  {
+   "id": "tt1492966",
+   "rank": 240,
+   "title": "Louie",
+   "image": "https://m.media-amazon.com/images/M/MV5BMWI4NDMxNGMtZGUxOS00MjJkLWIxMmItZGE1ODNjMDFjYzZmXkEyXkFqcGc@._V1_.jpg",
+   "imdb_rate": "8.5"
   },
   {
    "id": "tt26743760",
@@ -1743,6 +1743,13 @@
    "title": "Silicon Valley",
    "image": "https://m.media-amazon.com/images/M/MV5BMjhhYmZjZjgtOTc3Mi00ZmY3LWI3MTUtYzcyOGMxYWFmN2YyXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.5"
+  },
+  {
+   "id": "tt0203082",
+   "rank": 250,
+   "title": "Rurouni Kenshin: Trust & Betrayal",
+   "image": "https://m.media-amazon.com/images/M/MV5BOGNmMzUzOTItMjJjOC00MzMwLWJhMmQtNDE0NjFhNjM5YzhhXkEyXkFqcGc@._V1_.jpg",
+   "imdb_rate": "8.6"
   }
  ]
 }

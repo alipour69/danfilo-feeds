@@ -1,87 +1,87 @@
 {
- "updated_at": "2026-12-27T11:09:37Z",
- "weekend_start": "2026-12-18",
- "weekend_end": "2026-12-20",
+ "updated_at": "2026-12-28T13:04:04Z",
+ "weekend_start": "2026-12-25",
+ "weekend_end": "2026-12-27",
  "data": [
   {
    "id": "tt21357150",
    "rank": 1,
    "title": "Avengers: Doomsday",
    "image": "https://m.media-amazon.com/images/M/MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_.jpg",
-   "weekend": "$365.3M",
-   "gross": "$495M"
+   "weekend": "$117.9M",
+   "gross": "$637.2M"
+  },
+  {
+   "id": "tt26735127",
+   "rank": 2,
+   "title": "Jumanji: Open World",
+   "image": "https://m.media-amazon.com/images/M/MV5BMTkxNTFlMzktMmE4MS00MzE1LWIzYTEtYTY1OWVjZDRiZDdkXkEyXkFqcGc@._V1_.jpg",
+   "weekend": "$42.9M",
+   "gross": "$56M"
   },
   {
    "id": "tt31378509",
-   "rank": 2,
+   "rank": 3,
    "title": "Dune: Part Three",
    "image": "https://m.media-amazon.com/images/M/MV5BNDhiOTAwMjktZDc0ZS00MzVmLWFkNzktOGEzZTdlNzcyNDAxXkEyXkFqcGc@._V1_.jpg",
-   "weekend": "$78M",
-   "gross": "$99.3M"
+   "weekend": "$39.3M",
+   "gross": "$156.1M"
+  },
+  {
+   "id": "tt35514120",
+   "rank": 4,
+   "title": "Werwulf",
+   "image": "https://m.media-amazon.com/images/M/MV5BMDVhOGE4MzItMmEyYi00ZWNiLTk0YTUtODM1YWIwNmVmMWIyXkEyXkFqcGc@._V1_.jpg",
+   "weekend": "$20M",
+   "gross": "$20M"
+  },
+  {
+   "id": "tt32557122",
+   "rank": 5,
+   "title": "The Angry Birds Movie 3",
+   "image": "https://m.media-amazon.com/images/M/MV5BNjk4N2IwMzUtZDI2Ny00NTE2LTk4ZTMtODVhYjU2YjUwZDM5XkEyXkFqcGc@._V1_.jpg",
+   "weekend": "$9.7M",
+   "gross": "$16.9M"
+  },
+  {
+   "id": "tt30093348",
+   "rank": 6,
+   "title": "Mr. Irrelevant",
+   "image": "https://m.media-amazon.com/images/M/MV5BNmFhNTIyYzAtYzJlMS00Y2Y1LTg3NjEtNTdiNzhmYTk5YzQyXkEyXkFqcGc@._V1_.jpg",
+   "weekend": "$9.5M",
+   "gross": "$9.5M"
+  },
+  {
+   "id": "tt34718200",
+   "rank": 7,
+   "title": "The Debut",
+   "image": "https://m.media-amazon.com/images/M/MV5BNDZmOTRkMTgtYzUwOC00NDlhLWJkNmUtOTk5ZjJhYWZlNmFjXkEyXkFqcGc@._V1_.jpg",
+   "weekend": "$8M",
+   "gross": "$9.2M"
   },
   {
    "id": "tt32558705",
-   "rank": 3,
+   "rank": 8,
    "title": "The Hunger Games: Sunrise on the Reaping",
    "image": "https://m.media-amazon.com/images/M/MV5BNjEzYTE2ODEtNzY5Zi00ZmVmLWEyYzEtYjdlZWU2NjcyYzMzXkEyXkFqcGc@._V1_.jpg",
-   "weekend": "$6.3M",
-   "gross": "$303.8M"
+   "weekend": "$4.7M",
+   "gross": "$312.7M"
   },
   {
-   "id": "tt34491649",
-   "rank": 4,
-   "title": "Zero A.D.: The Birth of Christ",
-   "image": "https://m.media-amazon.com/images/M/MV5BZTgzOGI2MjgtZDg3NC00NDI4LWIwYTAtZjc1OTNhZjk0Y2Y2XkEyXkFqcGc@._V1_.jpg",
-   "weekend": "$3.3M",
-   "gross": "$24.8M"
+   "id": "tt28228084",
+   "rank": 9,
+   "title": "King",
+   "image": "https://m.media-amazon.com/images/M/MV5BMTc3ODc0OWYtNjM5YS00MDYyLTllMDgtMTZlYmFkNzhlZTgwXkEyXkFqcGc@._V1_.jpg",
+   "weekend": "$2.6M",
+   "gross": "$2.6M"
   },
   {
    "id": "tt34966140",
-   "rank": 5,
+   "rank": 10,
    "title": "Focker In-Law",
    "image": "https://m.media-amazon.com/images/M/MV5BOGI0NjhmMmEtNDAxZC00MDFjLThlNzUtYTUwMDkzMjMxNGIzXkEyXkFqcGc@._V1_.jpg",
-   "weekend": "$2.7M",
-   "gross": "$71M"
-  },
-  {
-   "id": "tt38077943",
-   "rank": 6,
-   "title": "Hexed",
-   "image": "https://m.media-amazon.com/images/M/MV5BOWM2YjUxMGUtMWNmYi00N2ZjLWI3MWEtMDJjNWQ0ZmYzMmYwXkEyXkFqcGc@._V1_.jpg",
    "weekend": "$1.8M",
-   "gross": "$53M"
-  },
-  {
-   "id": "tt38773219",
-   "rank": 7,
-   "title": "Ebenezer",
-   "image": "https://m.media-amazon.com/images/M/MV5BY2Y0NWM2N2EtMjdkMS00NTc0LTg4NDctZmUyYTA4YWZlY2EwXkEyXkFqcGc@._V1_.jpg",
-   "weekend": "$1.5M",
-   "gross": "$64.1M"
-  },
-  {
-   "id": "tt0038650",
-   "rank": 8,
-   "title": "It's a Wonderful Life",
-   "image": "https://m.media-amazon.com/images/M/MV5BMDM4OWFhYjEtNTE5Yy00NjcyLTg5N2UtZDQwNDZlYjlmNDU5XkEyXkFqcGc@._V1_.jpg",
-   "weekend": "$1.3M",
-   "gross": "$1.9M"
-  },
-  {
-   "id": "tt32432428",
-   "rank": 9,
-   "title": "Violent Night 2",
-   "image": "https://m.media-amazon.com/images/M/MV5BNWY3ZmRhOTQtZDE4ZS00NmNlLWIwNjgtZTdkY2I4NjRmMjY5XkEyXkFqcGc@._V1_.jpg",
-   "weekend": "$761.2K",
-   "gross": "$16.5M"
-  },
-  {
-   "id": "tt11995650",
-   "rank": 10,
-   "title": "I Play Rocky",
-   "image": "https://m.media-amazon.com/images/M/MV5BZTk4NjRhZjgtODAxYS00OTE3LWFhZjEtNmIyNzhhZDE0NTA3XkEyXkFqcGc@._V1_.jpg",
-   "weekend": "$395.1K",
-   "gross": "$33.7M"
+   "gross": "$73.1M"
   }
  ]
 }

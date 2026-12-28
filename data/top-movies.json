@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T11:09:37Z",
+ "updated_at": "2026-12-28T13:04:04Z",
  "data": [
   {
    "id": "tt0111161",
@@ -209,7 +209,7 @@
    "rank": 30,
    "title": "Star Wars: Episode IV - A New Hope",
    "image": "https://m.media-amazon.com/images/M/MV5BOGUwMDk0Y2MtNjBlNi00NmRiLTk2MWYtMGMyMDlhYmI4ZDBjXkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "8.6"
+   "imdb_rate": "8.5"
   },
   {
    "id": "tt0172495",
@@ -639,17 +639,17 @@
    "imdb_rate": "8.3"
   },
   {
-   "id": "tt33764258",
+   "id": "tt0435761",
    "rank": 92,
-   "title": "The Odyssey",
-   "image": "https://m.media-amazon.com/images/M/MV5BNTcyNmJlZmQtNDUwYy00NDBjLTg1NGQtYTY2Y2UxMWM3NmI1XkEyXkFqcGc@._V1_.jpg",
+   "title": "Toy Story 3",
+   "image": "https://m.media-amazon.com/images/M/MV5BMTgxOTY4Mjc0MF5BMl5BanBnXkFtZTcwNTA4MDQyMw@@._V1_.jpg",
    "imdb_rate": "8.3"
   },
   {
-   "id": "tt0435761",
+   "id": "tt33764258",
    "rank": 93,
-   "title": "Toy Story 3",
-   "image": "https://m.media-amazon.com/images/M/MV5BMTgxOTY4Mjc0MF5BMl5BanBnXkFtZTcwNTA4MDQyMw@@._V1_.jpg",
+   "title": "The Odyssey",
+   "image": "https://m.media-amazon.com/images/M/MV5BNTcyNmJlZmQtNDUwYy00NDBjLTg1NGQtYTY2Y2UxMWM3NmI1XkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.3"
   },
   {
@@ -926,31 +926,31 @@
    "imdb_rate": "8.3"
   },
   {
-   "id": "tt2056785",
-   "rank": 133,
-   "title": "Wildwood",
-   "image": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "8.4"
-  },
-  {
    "id": "tt0040522",
-   "rank": 134,
+   "rank": 133,
    "title": "Bicycle Thieves",
    "image": "https://m.media-amazon.com/images/M/MV5BMjIzMzAyMzg1Nl5BMl5BanBnXkFtZTgwMzMyNzk0MTE@._V1_.jpg",
    "imdb_rate": "8.2"
   },
   {
    "id": "tt0107290",
-   "rank": 135,
+   "rank": 134,
    "title": "Jurassic Park",
    "image": "https://m.media-amazon.com/images/M/MV5BMjM2MDgxMDg0Nl5BMl5BanBnXkFtZTgwNTM2OTM5NDE@._V1_.jpg",
    "imdb_rate": "8.2"
   },
   {
    "id": "tt0055031",
-   "rank": 136,
+   "rank": 135,
    "title": "Judgment at Nuremberg",
    "image": "https://m.media-amazon.com/images/M/MV5BNDc2ODQ5NTE2MV5BMl5BanBnXkFtZTcwODExMjUyNA@@._V1_.jpg",
+   "imdb_rate": "8.3"
+  },
+  {
+   "id": "tt2056785",
+   "rank": 136,
+   "title": "Wildwood",
+   "image": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.3"
   },
   {
@@ -1276,17 +1276,17 @@
    "imdb_rate": "8.1"
   },
   {
-   "id": "tt0050212",
+   "id": "tt0052618",
    "rank": 183,
-   "title": "The Bridge on the River Kwai",
-   "image": "https://m.media-amazon.com/images/M/MV5BNzdkYmU2YmItNmZiYy00OWQyLTg0YWYtZmUxM2U3YTRiNTQ1XkEyXkFqcGc@._V1_.jpg",
+   "title": "Ben-Hur",
+   "image": "https://m.media-amazon.com/images/M/MV5BNjg2M2E1YzYtOThmMC00NjAyLWI5MzgtMDEwOGFiODdlOGUzXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.1"
   },
   {
-   "id": "tt0052618",
+   "id": "tt0050212",
    "rank": 184,
-   "title": "Ben-Hur",
-   "image": "https://m.media-amazon.com/images/M/MV5BNjg2M2E1YzYtOThmMC00NjAyLWI5MzgtMDEwOGFiODdlOGUzXkEyXkFqcGc@._V1_.jpg",
+   "title": "The Bridge on the River Kwai",
+   "image": "https://m.media-amazon.com/images/M/MV5BNzdkYmU2YmItNmZiYy00OWQyLTg0YWYtZmUxM2U3YTRiNTQ1XkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.1"
   },
   {
@@ -1745,11 +1745,11 @@
    "imdb_rate": "8.2"
   },
   {
-   "id": "tt3417422",
+   "id": "tt21626284",
    "rank": 250,
-   "title": "Drishyam",
-   "image": "https://m.media-amazon.com/images/M/MV5BM2MwMjNlNjctYjA2ZS00ZDA4LWJmNTYtODg5NDY1YzQzZDg2XkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "8.4"
+   "title": "Lost Ladies",
+   "image": "https://m.media-amazon.com/images/M/MV5BZGI5NzVmNDktZWY2Ni00ZGMwLTlhMzctNzJhYTgzZmQ2ZjNjXkEyXkFqcGc@._V1_.jpg",
+   "imdb_rate": "8.3"
   }
  ]
 }
