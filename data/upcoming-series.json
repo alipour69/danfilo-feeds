@@ -1,14 +1,6 @@
 {
- "updated_at": "2026-12-28T13:04:04Z",
+ "updated_at": "2026-12-29T12:31:16Z",
  "data": [
-  {
-   "id": "tt5184576",
-   "title": "The Adrenaline Man",
-   "full_title": "The Adrenaline Man (2026)",
-   "date": "2026-12-29",
-   "type": "series",
-   "image": "https://m.media-amazon.com/images/M/MV5BNzJkZDFiYTMtNGYyMC00MjFjLTk2NzItMTg0NDllZWY0ZDZmXkEyXkFqcGc@._V1_.jpg"
-  },
   {
    "id": "tt53065772",
    "title": "Infinite: The Anime",
@@ -144,6 +136,14 @@
    "date": "2027-02-09",
    "type": "series",
    "image": "https://m.media-amazon.com/images/M/MV5BMGQ2YmU5Y2EtMmFhNy00YjM2LWI1OWQtOWIzNWNlMGM2ODZjXkEyXkFqcGc@._V1_.jpg"
+  },
+  {
+   "id": "tt13483280",
+   "title": "Einstein",
+   "full_title": "Einstein (2027)",
+   "date": "2027-02-12",
+   "type": "series",
+   "image": ""
   }
  ]
 }

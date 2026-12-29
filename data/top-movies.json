@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T13:04:04Z",
+ "updated_at": "2026-12-29T12:31:16Z",
  "data": [
   {
    "id": "tt0111161",
@@ -485,17 +485,17 @@
    "imdb_rate": "8.4"
   },
   {
-   "id": "tt0057565",
+   "id": "tt0090605",
    "rank": 70,
-   "title": "High and Low",
-   "image": "https://m.media-amazon.com/images/M/MV5BMGJiNzllYjktODAzNS00OGUzLTlmY2MtMjA2ZTZhYTY1OTc4XkEyXkFqcGc@._V1_.jpg",
+   "title": "Aliens",
+   "image": "https://m.media-amazon.com/images/M/MV5BN2ZiMmQ0YWItN2IwZS00Y2NhLWE0NzQtNGNiOGFjN2U4MWNmXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.4"
   },
   {
-   "id": "tt0090605",
+   "id": "tt0057565",
    "rank": 71,
-   "title": "Aliens",
-   "image": "https://m.media-amazon.com/images/M/MV5BN2ZiMmQ0YWItN2IwZS00Y2NhLWE0NzQtNGNiOGFjN2U4MWNmXkEyXkFqcGc@._V1_.jpg",
+   "title": "High and Low",
+   "image": "https://m.media-amazon.com/images/M/MV5BMGJiNzllYjktODAzNS00OGUzLTlmY2MtMjA2ZTZhYTY1OTc4XkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.4"
   },
   {
@@ -947,18 +947,18 @@
    "imdb_rate": "8.3"
   },
   {
-   "id": "tt2056785",
-   "rank": 136,
-   "title": "Wildwood",
-   "image": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "8.3"
-  },
-  {
    "id": "tt0372784",
-   "rank": 137,
+   "rank": 136,
    "title": "Batman Begins",
    "image": "https://m.media-amazon.com/images/M/MV5BMzA2NDQzZDEtNDU5Ni00YTlkLTg2OWEtYmQwM2Y1YTBjMjFjXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.2"
+  },
+  {
+   "id": "tt2056785",
+   "rank": 137,
+   "title": "Wildwood",
+   "image": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
+   "imdb_rate": "8.3"
   },
   {
    "id": "tt15398776",
@@ -1479,31 +1479,31 @@
    "imdb_rate": "8.1"
   },
   {
-   "id": "tt0015864",
-   "rank": 212,
-   "title": "The Gold Rush",
-   "image": "https://m.media-amazon.com/images/M/MV5BNGU1NjYzYTAtZmY0YS00NWIzLTkzNzUtYzc2ZTIyOTIxZjVhXkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "8.1"
-  },
-  {
    "id": "tt0978762",
-   "rank": 213,
+   "rank": 212,
    "title": "Mary and Max",
    "image": "https://m.media-amazon.com/images/M/MV5BNzY2Mjc4NjMtNGY4Mi00NzM5LTk3ZTQtN2VkNzVkMzRmM2Y2XkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.1"
   },
   {
-   "id": "tt0015324",
-   "rank": 214,
-   "title": "Sherlock Jr.",
-   "image": "https://m.media-amazon.com/images/M/MV5BMjQzM2E2NjYtYmRjMC00ZmVlLTljZTgtNmQ5MGZlNDYyZTc5XkEyXkFqcGc@._V1_.jpg",
+   "id": "tt0015864",
+   "rank": 213,
+   "title": "The Gold Rush",
+   "image": "https://m.media-amazon.com/images/M/MV5BNGU1NjYzYTAtZmY0YS00NWIzLTkzNzUtYzc2ZTIyOTIxZjVhXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.1"
   },
   {
    "id": "tt0075148",
-   "rank": 215,
+   "rank": 214,
    "title": "Rocky",
    "image": "https://m.media-amazon.com/images/M/MV5BZDEyY2M2MGMtYjg5OC00ZWFjLWFkZDQtNmQzZTdiYmYzZTBkXkEyXkFqcGc@._V1_.jpg",
+   "imdb_rate": "8.1"
+  },
+  {
+   "id": "tt0015324",
+   "rank": 215,
+   "title": "Sherlock Jr.",
+   "image": "https://m.media-amazon.com/images/M/MV5BMjQzM2E2NjYtYmRjMC00ZmVlLTljZTgtNmQ5MGZlNDYyZTc5XkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.1"
   },
   {
@@ -1577,17 +1577,17 @@
    "imdb_rate": "8.6"
   },
   {
-   "id": "tt0113247",
+   "id": "tt1895587",
    "rank": 226,
-   "title": "La haine",
-   "image": "https://m.media-amazon.com/images/M/MV5BMThlMDA3NDYtZGM2Zi00NmJhLThlYWItZjViZTkzZWU1ZWRiXkEyXkFqcGc@._V1_.jpg",
+   "title": "Spotlight",
+   "image": "https://m.media-amazon.com/images/M/MV5BMjIyOTM5OTIzNV5BMl5BanBnXkFtZTgwMDkzODE2NjE@._V1_.jpg",
    "imdb_rate": "8.1"
   },
   {
-   "id": "tt1895587",
+   "id": "tt0113247",
    "rank": 227,
-   "title": "Spotlight",
-   "image": "https://m.media-amazon.com/images/M/MV5BMjIyOTM5OTIzNV5BMl5BanBnXkFtZTgwMDkzODE2NjE@._V1_.jpg",
+   "title": "La haine",
+   "image": "https://m.media-amazon.com/images/M/MV5BMThlMDA3NDYtZGM2Zi00NmJhLThlYWItZjViZTkzZWU1ZWRiXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.1"
   },
   {
@@ -1724,25 +1724,25 @@
    "imdb_rate": "8.1"
   },
   {
-   "id": "tt0476735",
-   "rank": 247,
-   "title": "My Father and My Son",
-   "image": "https://m.media-amazon.com/images/M/MV5BZDE3MTBkNmQtNGFjMC00YTcwLWExY2ItN2MyMGZkNWJlMmFmXkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "8.2"
-  },
-  {
    "id": "tt4430212",
-   "rank": 248,
+   "rank": 247,
    "title": "Drishyam",
    "image": "https://m.media-amazon.com/images/M/MV5BMDRlZWFkMjEtYmYyZi00MmE5LWIzMzUtYmM2N2M5Y2UxZDJjXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.2"
   },
   {
-   "id": "tt1954470",
-   "rank": 249,
-   "title": "Gangs of Wasseypur",
-   "image": "https://m.media-amazon.com/images/M/MV5BNWQyMmJkYTItNDUyYS00MjgwLWFmYjUtOWQ1NmRjOGZlOTZhXkEyXkFqcGc@._V1_.jpg",
+   "id": "tt0476735",
+   "rank": 248,
+   "title": "My Father and My Son",
+   "image": "https://m.media-amazon.com/images/M/MV5BZDE3MTBkNmQtNGFjMC00YTcwLWExY2ItN2MyMGZkNWJlMmFmXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.2"
+  },
+  {
+   "id": "tt7019842",
+   "rank": 249,
+   "title": "96",
+   "image": "https://m.media-amazon.com/images/M/MV5BZjVkNWRjOGQtNzMyNy00N2VlLTg5OTctMzNiMjU4NjA1NzBhXkEyXkFqcGc@._V1_.jpg",
+   "imdb_rate": "8.4"
   },
   {
    "id": "tt21626284",

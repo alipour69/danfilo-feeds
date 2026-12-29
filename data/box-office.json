@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T13:04:04Z",
+ "updated_at": "2026-12-29T12:31:16Z",
  "weekend_start": "2026-12-25",
  "weekend_end": "2026-12-27",
  "data": [
@@ -8,16 +8,16 @@
    "rank": 1,
    "title": "Avengers: Doomsday",
    "image": "https://m.media-amazon.com/images/M/MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_.jpg",
-   "weekend": "$117.9M",
-   "gross": "$637.2M"
+   "weekend": "$117.6M",
+   "gross": "$637M"
   },
   {
    "id": "tt26735127",
    "rank": 2,
    "title": "Jumanji: Open World",
    "image": "https://m.media-amazon.com/images/M/MV5BMTkxNTFlMzktMmE4MS00MzE1LWIzYTEtYTY1OWVjZDRiZDdkXkEyXkFqcGc@._V1_.jpg",
-   "weekend": "$42.9M",
-   "gross": "$56M"
+   "weekend": "$55.6M",
+   "gross": "$55.6M"
   },
   {
    "id": "tt31378509",
@@ -32,8 +32,8 @@
    "rank": 4,
    "title": "Werwulf",
    "image": "https://m.media-amazon.com/images/M/MV5BMDVhOGE4MzItMmEyYi00ZWNiLTk0YTUtODM1YWIwNmVmMWIyXkEyXkFqcGc@._V1_.jpg",
-   "weekend": "$20M",
-   "gross": "$20M"
+   "weekend": "$20.1M",
+   "gross": "$20.1M"
   },
   {
    "id": "tt32557122",
@@ -80,8 +80,8 @@
    "rank": 10,
    "title": "Focker In-Law",
    "image": "https://m.media-amazon.com/images/M/MV5BOGI0NjhmMmEtNDAxZC00MDFjLThlNzUtYTUwMDkzMjMxNGIzXkEyXkFqcGc@._V1_.jpg",
-   "weekend": "$1.8M",
-   "gross": "$73.1M"
+   "weekend": "$1.9M",
+   "gross": "$73.2M"
   }
  ]
 }

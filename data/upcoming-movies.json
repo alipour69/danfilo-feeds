@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T13:04:04Z",
+ "updated_at": "2026-12-29T12:31:16Z",
  "data": [
   {
    "id": "tt9810236",
@@ -218,14 +218,6 @@
    "image": "https://m.media-amazon.com/images/M/MV5BYjlkYzRhOTQtNzNmZC00MzRlLTkyOWYtODhiZjE2M2U0NTkzXkEyXkFqcGc@._V1_.jpg"
   },
   {
-   "id": "tt37340919",
-   "title": "Imposters",
-   "full_title": "Imposters (2027)",
-   "date": "2027-01-26",
-   "type": "movie",
-   "image": "https://m.media-amazon.com/images/M/MV5BY2ExMzc5ZjktZDM2MC00NjQzLWFjNDUtZjI1YTg1YWE3MDg5XkEyXkFqcGc@._V1_.jpg"
-  },
-  {
    "id": "tt38119130",
    "title": "She Saw Us",
    "full_title": "She Saw Us (2027)",
@@ -360,6 +352,46 @@
    "date": "2027-02-10",
    "type": "movie",
    "image": "https://m.media-amazon.com/images/M/MV5BNjI3NGJlYWQtZDlmYy00ZTVkLTk2YTEtNTczYjM3YTVlNDk1XkEyXkFqcGc@._V1_.jpg"
+  },
+  {
+   "id": "tt33042320",
+   "title": "In a Violent Nature 2",
+   "full_title": "In a Violent Nature 2 (2027)",
+   "date": "2027-02-12",
+   "type": "movie",
+   "image": "https://m.media-amazon.com/images/M/MV5BYWMxNThjNDQtMjgyMS00MGJmLTk3YzEtMTRmNTM4NzY2NzU5XkEyXkFqcGc@._V1_.jpg"
+  },
+  {
+   "id": "tt9077514",
+   "title": "Narnia: The Magician's Nephew",
+   "full_title": "Narnia: The Magician's Nephew (2027)",
+   "date": "2027-02-12",
+   "type": "movie",
+   "image": "https://m.media-amazon.com/images/M/MV5BY2VkOGQ2ODAtZmE5NS00OTdmLWE4OTktYjA0Nzg1NzM2Y2JlXkEyXkFqcGc@._V1_.jpg"
+  },
+  {
+   "id": "tt35048085",
+   "title": "That's Her",
+   "full_title": "That's Her (2027)",
+   "date": "2027-02-12",
+   "type": "movie",
+   "image": ""
+  },
+  {
+   "id": "tt26443623",
+   "title": "Untitled Disney",
+   "full_title": "Untitled Disney (2027)",
+   "date": "2027-02-12",
+   "type": "movie",
+   "image": ""
+  },
+  {
+   "id": "tt32359344",
+   "title": "Wife & Dog",
+   "full_title": "Wife & Dog (2027)",
+   "date": "2027-02-12",
+   "type": "movie",
+   "image": "https://m.media-amazon.com/images/M/MV5BODUwOTRiMDYtMDFlYy00YmM5LTgxNmEtOTQxZjRmYmI3NmMyXkEyXkFqcGc@._V1_.jpg"
   }
  ]
 }
