@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T12:31:16Z",
+ "updated_at": "2026-12-30T11:51:53Z",
  "data": [
   {
    "id": "tt9810236",
@@ -127,7 +127,7 @@
    "full_title": "Occupant (2027)",
    "date": "2027-01-15",
    "type": "movie",
-   "image": "https://m.media-amazon.com/images/M/MV5BYzU4N2E2YmQtZmU1ZS00ZGM2LThjZDctMjg5YzNiYTg1ZWNiXkEyXkFqcGc@._V1_.jpg"
+   "image": ""
   },
   {
    "id": "tt33085567",
@@ -192,6 +192,14 @@
    "date": "2027-01-22",
    "type": "movie",
    "image": "https://m.media-amazon.com/images/M/MV5BMjQ4NjkxZDUtN2EyMC00ODAyLWFiY2MtYmU1YTI2Yzg4ZGFmXkEyXkFqcGc@._V1_.jpg"
+  },
+  {
+   "id": "tt38582706",
+   "title": "Arnie & Barney",
+   "full_title": "Arnie & Barney (2027)",
+   "date": "2027-01-22",
+   "type": "movie",
+   "image": "https://m.media-amazon.com/images/M/MV5BMzJmMWQxZGEtNGMzZC00YjM2LThiM2QtMTBmZTUzYTI3YjBiXkEyXkFqcGc@._V1_.jpg"
   },
   {
    "id": "tt43702464",
@@ -392,6 +400,14 @@
    "date": "2027-02-12",
    "type": "movie",
    "image": "https://m.media-amazon.com/images/M/MV5BODUwOTRiMDYtMDFlYy00YmM5LTgxNmEtOTQxZjRmYmI3NmMyXkEyXkFqcGc@._V1_.jpg"
+  },
+  {
+   "id": "tt42882721",
+   "title": "Cassi",
+   "full_title": "Cassi (2027)",
+   "date": "2027-02-13",
+   "type": "movie",
+   "image": "https://m.media-amazon.com/images/M/MV5BZmQyNDVkN2UtNDEyYS00ZDc4LWIzOTAtNjAyZGYzNDM1ZWZiXkEyXkFqcGc@._V1_.jpg"
   }
  ]
 }
