@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T11:51:53Z",
+ "updated_at": "2026-12-31T12:18:34Z",
  "data": [
   {
    "id": "tt0111161",
@@ -233,18 +233,18 @@
    "imdb_rate": "8.5"
   },
   {
-   "id": "tt6751668",
-   "rank": 34,
-   "title": "Parasite",
-   "image": "https://m.media-amazon.com/images/M/MV5BYjk1Y2U4MjQtY2ZiNS00OWQyLWI3MmYtZWUwNmRjYWRiNWNhXkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "8.5"
-  },
-  {
    "id": "tt6019206",
-   "rank": 35,
+   "rank": 34,
    "title": "Kill Bill: The Whole Bloody Affair",
    "image": "https://m.media-amazon.com/images/M/MV5BZDc2YzhkODAtZmRmZS00YzcxLWJkYWEtM2ZhZjY3MmMyZmJiXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.6"
+  },
+  {
+   "id": "tt6751668",
+   "rank": 35,
+   "title": "Parasite",
+   "image": "https://m.media-amazon.com/images/M/MV5BYjk1Y2U4MjQtY2ZiNS00OWQyLWI3MmYtZWUwNmRjYWRiNWNhXkEyXkFqcGc@._V1_.jpg",
+   "imdb_rate": "8.5"
   },
   {
    "id": "tt0095327",
@@ -646,17 +646,17 @@
    "imdb_rate": "8.3"
   },
   {
-   "id": "tt33764258",
+   "id": "tt0086190",
    "rank": 93,
-   "title": "The Odyssey",
-   "image": "https://m.media-amazon.com/images/M/MV5BNTcyNmJlZmQtNDUwYy00NDBjLTg1NGQtYTY2Y2UxMWM3NmI1XkEyXkFqcGc@._V1_.jpg",
+   "title": "Star Wars: Episode VI - Return of the Jedi",
+   "image": "https://m.media-amazon.com/images/M/MV5BNWEwOTI0MmUtMGNmNy00ODViLTlkZDQtZTg1YmQ3MDgyNTUzXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.3"
   },
   {
-   "id": "tt0086190",
+   "id": "tt33764258",
    "rank": 94,
-   "title": "Star Wars: Episode VI - Return of the Jedi",
-   "image": "https://m.media-amazon.com/images/M/MV5BNWEwOTI0MmUtMGNmNy00ODViLTlkZDQtZTg1YmQ3MDgyNTUzXkEyXkFqcGc@._V1_.jpg",
+   "title": "The Odyssey",
+   "image": "https://m.media-amazon.com/images/M/MV5BNTcyNmJlZmQtNDUwYy00NDBjLTg1NGQtYTY2Y2UxMWM3NmI1XkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.3"
   },
   {
@@ -968,32 +968,32 @@
    "imdb_rate": "8.2"
   },
   {
-   "id": "tt2056785",
-   "rank": 139,
-   "title": "Wildwood",
-   "image": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "8.3"
-  },
-  {
    "id": "tt0469494",
-   "rank": 140,
+   "rank": 139,
    "title": "There Will Be Blood",
    "image": "https://m.media-amazon.com/images/M/MV5BMjAxODQ4MDU5NV5BMl5BanBnXkFtZTcwMDU4MjU1MQ@@._V1_.jpg",
    "imdb_rate": "8.2"
   },
   {
    "id": "tt8503618",
-   "rank": 141,
+   "rank": 140,
    "title": "Hamilton",
    "image": "https://m.media-amazon.com/images/M/MV5BYTc3MWIyMzAtMTZmNC00YmNjLWIyZTgtMmU4NjZkYzZkOThkXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.3"
   },
   {
    "id": "tt0053291",
-   "rank": 142,
+   "rank": 141,
    "title": "Some Like It Hot",
    "image": "https://m.media-amazon.com/images/M/MV5BZTllZDYyNjEtY2RmMS00NmJhLWI4ODAtMTQ0NWFiZTJhZjA0XkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.2"
+  },
+  {
+   "id": "tt2056785",
+   "rank": 142,
+   "title": "Wildwood",
+   "image": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
+   "imdb_rate": "8.3"
   },
   {
    "id": "tt0058625",
@@ -1279,7 +1279,7 @@
    "id": "tt0052618",
    "rank": 183,
    "title": "Ben-Hur",
-   "image": "https://m.media-amazon.com/images/M/MV5BNjg2M2E1YzYtOThmMC00NjAyLWI5MzgtMDEwOGFiODdlOGUzXkEyXkFqcGc@._V1_.jpg",
+   "image": "https://m.media-amazon.com/images/M/MV5BN2FmYmFkOGQtMjUxZC00NDY5LTlkNTItOGVmMTMzMmFjZmZjXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.1"
   },
   {
@@ -1542,18 +1542,18 @@
    "imdb_rate": "8.1"
   },
   {
-   "id": "tt26548265",
-   "rank": 221,
-   "title": "Maharaja",
-   "image": "https://m.media-amazon.com/images/M/MV5BZWQ2YzJmNjMtNGEzMC00YzkwLTk0Y2QtODdkMjFkM2UwNDU1XkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "8.3"
-  },
-  {
    "id": "tt0031679",
-   "rank": 222,
+   "rank": 221,
    "title": "Mr. Smith Goes to Washington",
    "image": "https://m.media-amazon.com/images/M/MV5BMDU4ZjNmMjEtMjcxYi00NDAxLWFlMjQtNWIyNjg5NWUzNTdjXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.1"
+  },
+  {
+   "id": "tt26548265",
+   "rank": 222,
+   "title": "Maharaja",
+   "image": "https://m.media-amazon.com/images/M/MV5BZWQ2YzJmNjMtNGEzMC00YzkwLTk0Y2QtODdkMjFkM2UwNDU1XkEyXkFqcGc@._V1_.jpg",
+   "imdb_rate": "8.3"
   },
   {
    "id": "tt0059742",
@@ -1612,18 +1612,18 @@
    "imdb_rate": "8.1"
   },
   {
-   "id": "tt0317705",
-   "rank": 231,
-   "title": "The Incredibles",
-   "image": "https://m.media-amazon.com/images/M/MV5BMTY5OTU0OTc2NV5BMl5BanBnXkFtZTcwMzU4MDcyMQ@@._V1_.jpg",
-   "imdb_rate": "8.0"
-  },
-  {
    "id": "tt0041959",
-   "rank": 232,
+   "rank": 231,
    "title": "The Third Man",
    "image": "https://m.media-amazon.com/images/M/MV5BNGVjMTMxZTQtMmVlNy00YmI0LWJjMDUtYTgyZWU1Njg5ZGRiXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.1"
+  },
+  {
+   "id": "tt0317705",
+   "rank": 232,
+   "title": "The Incredibles",
+   "image": "https://m.media-amazon.com/images/M/MV5BMTY5OTU0OTc2NV5BMl5BanBnXkFtZTcwMzU4MDcyMQ@@._V1_.jpg",
+   "imdb_rate": "8.0"
   },
   {
    "id": "tt0047296",
@@ -1689,17 +1689,17 @@
    "imdb_rate": "8.0"
   },
   {
-   "id": "tt0058946",
+   "id": "tt1979320",
    "rank": 242,
-   "title": "The Battle of Algiers",
-   "image": "https://m.media-amazon.com/images/M/MV5BMTY2Mjk0OGEtYTM3Yy00ZWZiLWFhNjAtNGExMjEzNGVmMDMxXkEyXkFqcGc@._V1_.jpg",
+   "title": "Rush",
+   "image": "https://m.media-amazon.com/images/M/MV5BMTZhOGQxM2ItNGQyYy00YzE5LWI5MjMtNmMzNGQzNDE1OTUzXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.1"
   },
   {
-   "id": "tt1979320",
+   "id": "tt0058946",
    "rank": 243,
-   "title": "Rush",
-   "image": "https://m.media-amazon.com/images/M/MV5BMTZhOGQxM2ItNGQyYy00YzE5LWI5MjMtNmMzNGQzNDE1OTUzXkEyXkFqcGc@._V1_.jpg",
+   "title": "The Battle of Algiers",
+   "image": "https://m.media-amazon.com/images/M/MV5BMTY2Mjk0OGEtYTM3Yy00ZWZiLWFhNjAtNGExMjEzNGVmMDMxXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.1"
   },
   {
@@ -1738,18 +1738,18 @@
    "imdb_rate": "8.2"
   },
   {
-   "id": "tt7019842",
-   "rank": 249,
-   "title": "96",
-   "image": "https://m.media-amazon.com/images/M/MV5BZjVkNWRjOGQtNzMyNy00N2VlLTg5OTctMzNiMjU4NjA1NzBhXkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "8.4"
-  },
-  {
    "id": "tt1954470",
-   "rank": 250,
+   "rank": 249,
    "title": "Gangs of Wasseypur",
    "image": "https://m.media-amazon.com/images/M/MV5BNWQyMmJkYTItNDUyYS00MjgwLWFmYjUtOWQ1NmRjOGZlOTZhXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.2"
+  },
+  {
+   "id": "tt20850406",
+   "rank": 250,
+   "title": "Sita Ramam",
+   "image": "https://m.media-amazon.com/images/M/MV5BMTZhYzViMWMtMjNhMi00ZGMwLWJhMGItNzUwYWJlMjJjNGI1XkEyXkFqcGc@._V1_.jpg",
+   "imdb_rate": "8.5"
   }
  ]
 }

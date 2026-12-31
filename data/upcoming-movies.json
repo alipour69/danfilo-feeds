@@ -1,14 +1,6 @@
 {
- "updated_at": "2026-12-30T11:51:53Z",
+ "updated_at": "2026-12-31T12:18:34Z",
  "data": [
-  {
-   "id": "tt9810236",
-   "title": "Apophis 2029",
-   "full_title": "Apophis 2029 (2026)",
-   "date": "2026-12-30",
-   "type": "movie",
-   "image": "https://m.media-amazon.com/images/M/MV5BZDkwNDJjNDUtNTRhNy00ZWRiLTkxNTMtZmI2N2I3ODg1OWYzXkEyXkFqcGc@._V1_.jpg"
-  },
   {
    "id": "tt34378250",
    "title": "Pendulum",
@@ -167,7 +159,7 @@
    "full_title": "Love & War (2027)",
    "date": "2027-01-21",
    "type": "movie",
-   "image": "https://m.media-amazon.com/images/M/MV5BNDFiOGMxYmQtYWZiNy00YjViLTg2OGMtZjhmMGUxNDNkNTE0XkEyXkFqcGc@._V1_.jpg"
+   "image": "https://m.media-amazon.com/images/M/MV5BZTgyOTJhYTAtZGM0Ni00YjNkLTg2ZGEtOGJhYmNhNzYyMzUyXkEyXkFqcGc@._V1_.jpg"
   },
   {
    "id": "tt38220998",
