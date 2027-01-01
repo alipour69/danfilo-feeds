@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T12:18:34Z",
+ "updated_at": "2027-01-01T12:47:00Z",
  "weekend_start": "2026-12-25",
  "weekend_end": "2026-12-27",
  "data": [
@@ -9,7 +9,7 @@
    "title": "Avengers: Doomsday",
    "image": "https://m.media-amazon.com/images/M/MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_.jpg",
    "weekend": "$117.6M",
-   "gross": "$681.5M"
+   "gross": "$700.6M"
   },
   {
    "id": "tt26735127",
@@ -17,7 +17,7 @@
    "title": "Jumanji: Open World",
    "image": "https://m.media-amazon.com/images/M/MV5BMTkxNTFlMzktMmE4MS00MzE1LWIzYTEtYTY1OWVjZDRiZDdkXkEyXkFqcGc@._V1_.jpg",
    "weekend": "$55.6M",
-   "gross": "$74.5M"
+   "gross": "$83.2M"
   },
   {
    "id": "tt31378509",
@@ -33,7 +33,7 @@
    "title": "Werwulf",
    "image": "https://m.media-amazon.com/images/M/MV5BMDVhOGE4MzItMmEyYi00ZWNiLTk0YTUtODM1YWIwNmVmMWIyXkEyXkFqcGc@._V1_.jpg",
    "weekend": "$20.1M",
-   "gross": "$26.4M"
+   "gross": "$29.3M"
   },
   {
    "id": "tt32557122",
@@ -65,7 +65,7 @@
    "title": "The Hunger Games: Sunrise on the Reaping",
    "image": "https://m.media-amazon.com/images/M/MV5BNjEzYTE2ODEtNzY5Zi00ZmVmLWEyYzEtYjdlZWU2NjcyYzMzXkEyXkFqcGc@._V1_.jpg",
    "weekend": "$4.7M",
-   "gross": "$315.4M"
+   "gross": "$316.6M"
   },
   {
    "id": "tt28228084",
@@ -81,7 +81,7 @@
    "title": "Focker In-Law",
    "image": "https://m.media-amazon.com/images/M/MV5BOGI0NjhmMmEtNDAxZC00MDFjLThlNzUtYTUwMDkzMjMxNGIzXkEyXkFqcGc@._V1_.jpg",
    "weekend": "$1.9M",
-   "gross": "$73.9M"
+   "gross": "$74.2M"
   }
  ]
 }

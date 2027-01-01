@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T12:18:34Z",
+ "updated_at": "2027-01-01T12:47:00Z",
  "data": [
   {
    "id": "tt0903747",
@@ -163,17 +163,17 @@
    "imdb_rate": "9.0"
   },
   {
-   "id": "tt1475582",
+   "id": "tt0103359",
    "rank": 24,
-   "title": "Sherlock",
-   "image": "https://m.media-amazon.com/images/M/MV5BMjRhZDdjMDYtMTg5Yy00NGI4LWI3ZDgtYjNkNDc4MzJkNDRjXkEyXkFqcGc@._V1_.jpg",
+   "title": "Batman: The Animated Series",
+   "image": "https://m.media-amazon.com/images/M/MV5BZjM2NjMwMjctZmMxZi00ZTRiLWI1NTItZDc4YTc4YWI2NTRjXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "9.0"
   },
   {
-   "id": "tt0103359",
+   "id": "tt1475582",
    "rank": 25,
-   "title": "Batman: The Animated Series",
-   "image": "https://m.media-amazon.com/images/M/MV5BZjM2NjMwMjctZmMxZi00ZTRiLWI1NTItZDc4YTc4YWI2NTRjXkEyXkFqcGc@._V1_.jpg",
+   "title": "Sherlock",
+   "image": "https://m.media-amazon.com/images/M/MV5BMjRhZDdjMDYtMTg5Yy00NGI4LWI3ZDgtYjNkNDc4MzJkNDRjXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "9.0"
   },
   {
@@ -622,7 +622,7 @@
    "rank": 89,
    "title": "My Mister",
    "image": "https://m.media-amazon.com/images/M/MV5BNmI5MWJiOGQtZDk0Yy00ZDg1LWE3MjQtNGVmNzAxYmEzNmExXkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "9.0"
+   "imdb_rate": "8.9"
   },
   {
    "id": "tt3718778",
@@ -758,18 +758,18 @@
    "imdb_rate": "8.7"
   },
   {
-   "id": "tt16026746",
-   "rank": 109,
-   "title": "X-Men '97",
-   "image": "https://m.media-amazon.com/images/M/MV5BZDE0Zjk5OGYtZTk3OC00ZDZhLWE2NGQtNzc3NmJhNjljYzY5XkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "8.7"
-  },
-  {
    "id": "tt0281491",
-   "rank": 110,
+   "rank": 109,
    "title": "Still Game",
    "image": "https://m.media-amazon.com/images/M/MV5BNzlkNmM1YTAtZTVhNS00ODhlLTg2MGUtYTU3NDMxYWZiZjI2XkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.9"
+  },
+  {
+   "id": "tt16026746",
+   "rank": 110,
+   "title": "X-Men '97",
+   "image": "https://m.media-amazon.com/images/M/MV5BZDE0Zjk5OGYtZTk3OC00ZDZhLWE2NGQtNzc3NmJhNjljYzY5XkEyXkFqcGc@._V1_.jpg",
+   "imdb_rate": "8.7"
   },
   {
    "id": "tt13309742",
@@ -814,17 +814,17 @@
    "imdb_rate": "9.0"
   },
   {
-   "id": "tt0412142",
+   "id": "tt0994314",
    "rank": 117,
-   "title": "House",
-   "image": "https://m.media-amazon.com/images/M/MV5BMjgxYjAwNmMtYTAwZC00YmQxLWJlOTMtMWM0NGJmNDE0YmI2XkEyXkFqcGc@._V1_.jpg",
+   "title": "Code Geass: Lelouch of the Rebellion",
+   "image": "https://m.media-amazon.com/images/M/MV5BNTk4MWYwNmUtODFjNC00NWJhLWExNGYtMGU4YmRlNzEwOTY1XkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.7"
   },
   {
-   "id": "tt0994314",
+   "id": "tt0412142",
    "rank": 118,
-   "title": "Code Geass: Lelouch of the Rebellion",
-   "image": "https://m.media-amazon.com/images/M/MV5BNTk4MWYwNmUtODFjNC00NWJhLWExNGYtMGU4YmRlNzEwOTY1XkEyXkFqcGc@._V1_.jpg",
+   "title": "House",
+   "image": "https://m.media-amazon.com/images/M/MV5BMjgxYjAwNmMtYTAwZC00YmQxLWJlOTMtMWM0NGJmNDE0YmI2XkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.7"
   },
   {
@@ -1080,18 +1080,18 @@
    "imdb_rate": "8.6"
   },
   {
-   "id": "tt4063800",
-   "rank": 155,
-   "title": "The Bureau",
-   "image": "https://m.media-amazon.com/images/M/MV5BZDk2NDA3MzktNTQyOS00YjY0LWI2ZDgtMWI2MTQ5N2Q1Njg0XkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "8.7"
-  },
-  {
    "id": "tt10332508",
-   "rank": 156,
+   "rank": 155,
    "title": "Primal",
    "image": "https://m.media-amazon.com/images/M/MV5BOTc0NTUyYmItOTY4Yi00ZjY5LWI1NjMtNDgyODJhYWRiY2UxXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.6"
+  },
+  {
+   "id": "tt4063800",
+   "rank": 156,
+   "title": "The Bureau",
+   "image": "https://m.media-amazon.com/images/M/MV5BZDk2NDA3MzktNTQyOS00YjY0LWI2ZDgtMWI2MTQ5N2Q1Njg0XkEyXkFqcGc@._V1_.jpg",
+   "imdb_rate": "8.7"
   },
   {
    "id": "tt0229889",
@@ -1311,17 +1311,17 @@
    "imdb_rate": "8.6"
   },
   {
-   "id": "tt1710308",
+   "id": "tt4574334",
    "rank": 188,
-   "title": "Regular Show",
-   "image": "https://m.media-amazon.com/images/M/MV5BMWVmMDJmYWQtMTg5Yy00NmJlLWJmNjEtYTIyYmRjMDdmMTRlXkEyXkFqcGc@._V1_.jpg",
+   "title": "Stranger Things",
+   "image": "https://m.media-amazon.com/images/M/MV5BMjEzMDAxOTUyMV5BMl5BanBnXkFtZTgwNzAxMzYzOTE@._V1_.jpg",
    "imdb_rate": "8.6"
   },
   {
-   "id": "tt4574334",
+   "id": "tt1710308",
    "rank": 189,
-   "title": "Stranger Things",
-   "image": "https://m.media-amazon.com/images/M/MV5BMjEzMDAxOTUyMV5BMl5BanBnXkFtZTgwNzAxMzYzOTE@._V1_.jpg",
+   "title": "Regular Show",
+   "image": "https://m.media-amazon.com/images/M/MV5BMWVmMDJmYWQtMTg5Yy00NmJlLWJmNjEtYTIyYmRjMDdmMTRlXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.6"
   },
   {
@@ -1612,18 +1612,18 @@
    "imdb_rate": "8.5"
   },
   {
-   "id": "tt2100976",
-   "rank": 231,
-   "title": "Impractical Jokers",
-   "image": "https://m.media-amazon.com/images/M/MV5BYjViMmNjNWQtNGY1Ni00ODZmLTk5YTctNGY5YzM5NjM0NDQ3XkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "8.5"
-  },
-  {
    "id": "tt3895150",
-   "rank": 232,
+   "rank": 231,
    "title": "Your Lie in April",
    "image": "https://m.media-amazon.com/images/M/MV5BZjRhOGVhOGEtNzYyNy00YjVlLWI3MDQtZjkxZmYzZTBkODdjXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.6"
+  },
+  {
+   "id": "tt2100976",
+   "rank": 232,
+   "title": "Impractical Jokers",
+   "image": "https://m.media-amazon.com/images/M/MV5BYjViMmNjNWQtNGY1Ni00ODZmLTk5YTctNGY5YzM5NjM0NDQ3XkEyXkFqcGc@._V1_.jpg",
+   "imdb_rate": "8.5"
   },
   {
    "id": "tt7278862",
@@ -1668,17 +1668,17 @@
    "imdb_rate": "8.6"
   },
   {
-   "id": "tt1190634",
+   "id": "tt1492966",
    "rank": 239,
-   "title": "The Boys",
-   "image": "https://m.media-amazon.com/images/M/MV5BZjU4OWNiYzQtMzc1NS00NjZlLTgyYTctZWY4ZmEzMTkxYjA4XkEyXkFqcGc@._V1_.jpg",
+   "title": "Louie",
+   "image": "https://m.media-amazon.com/images/M/MV5BMWI4NDMxNGMtZGUxOS00MjJkLWIxMmItZGE1ODNjMDFjYzZmXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.5"
   },
   {
-   "id": "tt1492966",
+   "id": "tt1190634",
    "rank": 240,
-   "title": "Louie",
-   "image": "https://m.media-amazon.com/images/M/MV5BMWI4NDMxNGMtZGUxOS00MjJkLWIxMmItZGE1ODNjMDFjYzZmXkEyXkFqcGc@._V1_.jpg",
+   "title": "The Boys",
+   "image": "https://m.media-amazon.com/images/M/MV5BZjU4OWNiYzQtMzc1NS00NjZlLTgyYTctZWY4ZmEzMTkxYjA4XkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.5"
   },
   {
@@ -1703,17 +1703,17 @@
    "imdb_rate": "8.5"
   },
   {
-   "id": "tt4236770",
+   "id": "tt2359704",
    "rank": 244,
-   "title": "Yellowstone",
-   "image": "https://m.media-amazon.com/images/M/MV5BZTYxYTdjZjEtNTc0My00NDU2LTkwZmQtNjhhNmJiMzQ3Zjc1XkEyXkFqcGc@._V1_.jpg",
+   "title": "JoJo's Bizarre Adventure",
+   "image": "https://m.media-amazon.com/images/M/MV5BMzIyNzY4NTMtNmVhYS00OWFhLTkwMWMtOGFkNTdmNWU2ZDdiXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.6"
   },
   {
-   "id": "tt2359704",
+   "id": "tt4236770",
    "rank": 245,
-   "title": "JoJo's Bizarre Adventure",
-   "image": "https://m.media-amazon.com/images/M/MV5BMzIyNzY4NTMtNmVhYS00OWFhLTkwMWMtOGFkNTdmNWU2ZDdiXkEyXkFqcGc@._V1_.jpg",
+   "title": "Yellowstone",
+   "image": "https://m.media-amazon.com/images/M/MV5BZTYxYTdjZjEtNTc0My00NDU2LTkwZmQtNjhhNmJiMzQ3Zjc1XkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.6"
   },
   {
@@ -1745,11 +1745,11 @@
    "imdb_rate": "8.6"
   },
   {
-   "id": "tt2575988",
+   "id": "tt0088727",
    "rank": 250,
-   "title": "Silicon Valley",
-   "image": "https://m.media-amazon.com/images/M/MV5BMjhhYmZjZjgtOTc3Mi00ZmY3LWI3MTUtYzcyOGMxYWFmN2YyXkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "8.5"
+   "title": "Anne of Green Gables",
+   "image": "https://m.media-amazon.com/images/M/MV5BMGFjNGEzNjItZjU3Ny00MjM2LWJhOWEtMmFiOTQyY2U3YjExXkEyXkFqcGc@._V1_.jpg",
+   "imdb_rate": "8.6"
   }
  ]
 }
