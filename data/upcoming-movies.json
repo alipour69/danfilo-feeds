@@ -1,30 +1,6 @@
 {
- "updated_at": "2027-01-01T12:47:00Z",
+ "updated_at": "2027-01-02T11:28:26Z",
  "data": [
-  {
-   "id": "tt34378250",
-   "title": "Pendulum",
-   "full_title": "Pendulum (2027)",
-   "date": "2027-01-01",
-   "type": "movie",
-   "image": "https://m.media-amazon.com/images/M/MV5BMGQ1OWE4MDgtODc1MS00MjRmLWI2NGItOWFjN2FmMzVkMGYyXkEyXkFqcGc@._V1_.jpg"
-  },
-  {
-   "id": "tt32768282",
-   "title": "Untitled Bernie Taupin Documentary",
-   "full_title": "Untitled Bernie Taupin Documentary (2027)",
-   "date": "2027-01-01",
-   "type": "movie",
-   "image": ""
-  },
-  {
-   "id": "tt32029049",
-   "title": "VISA - Vintara Saradaga",
-   "full_title": "VISA - Vintara Saradaga (2027)",
-   "date": "2027-01-01",
-   "type": "movie",
-   "image": "https://m.media-amazon.com/images/M/MV5BOWI4NjliZDEtNGI1Mi00MWMzLTg5NDItODZkOWYwYThiYWNiXkEyXkFqcGc@._V1_.jpg"
-  },
   {
    "id": "tt37171180",
    "title": "Artificial",

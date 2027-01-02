@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T12:47:00Z",
+ "updated_at": "2027-01-02T11:28:26Z",
  "data": [
   {
    "id": "tt0111161",
@@ -233,18 +233,18 @@
    "imdb_rate": "8.5"
   },
   {
-   "id": "tt6019206",
-   "rank": 34,
-   "title": "Kill Bill: The Whole Bloody Affair",
-   "image": "https://m.media-amazon.com/images/M/MV5BZDc2YzhkODAtZmRmZS00YzcxLWJkYWEtM2ZhZjY3MmMyZmJiXkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "8.6"
-  },
-  {
    "id": "tt6751668",
-   "rank": 35,
+   "rank": 34,
    "title": "Parasite",
    "image": "https://m.media-amazon.com/images/M/MV5BYjk1Y2U4MjQtY2ZiNS00OWQyLWI3MmYtZWUwNmRjYWRiNWNhXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.5"
+  },
+  {
+   "id": "tt6019206",
+   "rank": 35,
+   "title": "Kill Bill: The Whole Bloody Affair",
+   "image": "https://m.media-amazon.com/images/M/MV5BZDc2YzhkODAtZmRmZS00YzcxLWJkYWEtM2ZhZjY3MmMyZmJiXkEyXkFqcGc@._V1_.jpg",
+   "imdb_rate": "8.6"
   },
   {
    "id": "tt0095327",
@@ -387,18 +387,18 @@
    "imdb_rate": "8.4"
   },
   {
-   "id": "tt0021749",
-   "rank": 56,
-   "title": "City Lights",
-   "image": "https://m.media-amazon.com/images/M/MV5BM2U4NjgzODUtODkyOC00YTE2LTlhNTItYzFlYmM1NTEzZDA2XkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "8.5"
-  },
-  {
    "id": "tt0078788",
-   "rank": 57,
+   "rank": 56,
    "title": "Apocalypse Now",
    "image": "https://m.media-amazon.com/images/M/MV5BZDhiMTljYjYtODc1Yy00MmEwLTg2OTYtYmE1YTRmNDE4MmEwXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.4"
+  },
+  {
+   "id": "tt0021749",
+   "rank": 57,
+   "title": "City Lights",
+   "image": "https://m.media-amazon.com/images/M/MV5BM2U4NjgzODUtODkyOC00YTE2LTlhNTItYzFlYmM1NTEzZDA2XkEyXkFqcGc@._V1_.jpg",
+   "imdb_rate": "8.5"
   },
   {
    "id": "tt4154756",
@@ -545,7 +545,7 @@
    "rank": 78,
    "title": "Amadeus",
    "image": "https://m.media-amazon.com/images/M/MV5BMzc2MjM0NTMtOGY4NC00NzY1LWE2ODUtZjMzY2RhNGNkZDAyXkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "8.3"
+   "imdb_rate": "8.4"
   },
   {
    "id": "tt33175825",
@@ -653,24 +653,24 @@
    "imdb_rate": "8.3"
   },
   {
-   "id": "tt33764258",
-   "rank": 94,
-   "title": "The Odyssey",
-   "image": "https://m.media-amazon.com/images/M/MV5BNTcyNmJlZmQtNDUwYy00NDBjLTg1NGQtYTY2Y2UxMWM3NmI1XkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "8.3"
-  },
-  {
    "id": "tt1255953",
-   "rank": 95,
+   "rank": 94,
    "title": "Incendies",
    "image": "https://m.media-amazon.com/images/M/MV5BYWFmMjdmNjctNzhhOC00ZmMzLTkwOGItMmVmZDU4MjE2MTYwXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.3"
   },
   {
    "id": "tt0091251",
-   "rank": 96,
+   "rank": 95,
    "title": "Come and See",
    "image": "https://m.media-amazon.com/images/M/MV5BNDlkZmVkZDAtZGFmMS00OWIzLWJkY2YtNWE5NjNhNjhiZGE3XkEyXkFqcGc@._V1_.jpg",
+   "imdb_rate": "8.3"
+  },
+  {
+   "id": "tt33764258",
+   "rank": 96,
+   "title": "The Odyssey",
+   "image": "https://m.media-amazon.com/images/M/MV5BNTcyNmJlZmQtNDUwYy00NDBjLTg1NGQtYTY2Y2UxMWM3NmI1XkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.3"
   },
   {
@@ -744,17 +744,17 @@
    "imdb_rate": "8.2"
   },
   {
-   "id": "tt0062622",
+   "id": "tt0036775",
    "rank": 107,
-   "title": "2001: A Space Odyssey",
-   "image": "https://m.media-amazon.com/images/M/MV5BNjU0NDFkMTQtZWY5OS00MmZhLTg3Y2QtZmJhMzMzMWYyYjc2XkEyXkFqcGc@._V1_.jpg",
+   "title": "Double Indemnity",
+   "image": "https://m.media-amazon.com/images/M/MV5BM2YwNjZlZDktNTlmNS00ODQwLWJmNmUtYmE1NTBhYjc1YTY5XkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.3"
   },
   {
-   "id": "tt0036775",
+   "id": "tt0062622",
    "rank": 108,
-   "title": "Double Indemnity",
-   "image": "https://m.media-amazon.com/images/M/MV5BM2YwNjZlZDktNTlmNS00ODQwLWJmNmUtYmE1NTBhYjc1YTY5XkEyXkFqcGc@._V1_.jpg",
+   "title": "2001: A Space Odyssey",
+   "image": "https://m.media-amazon.com/images/M/MV5BNjU0NDFkMTQtZWY5OS00MmZhLTg3Y2QtZmJhMzMzMWYyYjc2XkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.3"
   },
   {
@@ -996,18 +996,18 @@
    "imdb_rate": "8.4"
   },
   {
-   "id": "tt2056785",
-   "rank": 143,
-   "title": "Wildwood",
-   "image": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "8.3"
-  },
-  {
    "id": "tt0075314",
-   "rank": 144,
+   "rank": 143,
    "title": "Taxi Driver",
    "image": "https://m.media-amazon.com/images/M/MV5BZDNhMGYwM2UtMTdlZS00MGQ1LWI2YzAtODY5YWI1MjYyNzRmXkEyXkFqcGc@._V1_.jpg",
    "imdb_rate": "8.2"
+  },
+  {
+   "id": "tt2056785",
+   "rank": 144,
+   "title": "Wildwood",
+   "image": "https://m.media-amazon.com/images/M/MV5BN2JjOGQ1OGMtZmUwYS00YmQ2LTllNzQtZjU2YjY1NzM2NzJjXkEyXkFqcGc@._V1_.jpg",
+   "imdb_rate": "8.3"
   },
   {
    "id": "tt10272386",
@@ -1745,11 +1745,11 @@
    "imdb_rate": "8.3"
   },
   {
-   "id": "tt1954470",
+   "id": "tt0019254",
    "rank": 250,
-   "title": "Gangs of Wasseypur",
-   "image": "https://m.media-amazon.com/images/M/MV5BNWQyMmJkYTItNDUyYS00MjgwLWFmYjUtOWQ1NmRjOGZlOTZhXkEyXkFqcGc@._V1_.jpg",
-   "imdb_rate": "8.2"
+   "title": "The Passion of Joan of Arc",
+   "image": "https://m.media-amazon.com/images/M/MV5BNTE1MDliZjgtYTU2Yy00YjAxLTljYTItNDE2ZGYwYTY1MGQ1XkEyXkFqcGc@._V1_.jpg",
+   "imdb_rate": "8.1"
   }
  ]
 }

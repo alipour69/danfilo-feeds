@@ -1,22 +1,6 @@
 {
- "updated_at": "2027-01-01T12:47:00Z",
+ "updated_at": "2027-01-02T11:28:26Z",
  "data": [
-  {
-   "id": "tt18069736",
-   "title": "Delphi",
-   "full_title": "Delphi (2027)",
-   "date": "2027-01-01",
-   "type": "series",
-   "image": "https://m.media-amazon.com/images/M/MV5BZDRhNDJkNWEtMDlhNC00ZTBmLWI3NTktNDc2OTViZGFlY2JlXkEyXkFqcGc@._V1_.jpg"
-  },
-  {
-   "id": "tt53065772",
-   "title": "Infinite: The Anime",
-   "full_title": "Infinite: The Anime (2027)",
-   "date": "2027-01-01",
-   "type": "series",
-   "image": "https://m.media-amazon.com/images/M/MV5BNzBkY2E1YWUtMjg2ZS00MzFjLWI4NjUtNWUzMGQ5ZDQxZmVlXkEyXkFqcGc@._V1_.jpg"
-  },
   {
    "id": "tt39365305",
    "title": "The Rockford Files",
@@ -80,6 +64,14 @@
    "date": "2027-01-07",
    "type": "series",
    "image": "https://m.media-amazon.com/images/M/MV5BYWYxZWE1OWYtNDdjZi00Y2ZjLTg5Y2EtYmM5Mzk5MDhhYzA4XkEyXkFqcGc@._V1_.jpg"
+  },
+  {
+   "id": "tt40431842",
+   "title": "Strange Fortunes with Kevin Bacon",
+   "full_title": "Strange Fortunes with Kevin Bacon (2027)",
+   "date": "2027-01-07",
+   "type": "series",
+   "image": ""
   },
   {
    "id": "tt34688190",
